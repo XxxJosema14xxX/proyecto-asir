@@ -77,17 +77,17 @@ Respuesta:
 - Captar clientes y presupuestarlos: se encarga el comercial
 - Decidir las funciones de la aplicación y coordinar el trabajo: se encargan los jefes de proyecto
 - Desarrollar la aplicación y corregir errores: se encargan los programadores
-- Atender dudas:
+- Atender dudas: Dos personas del soporte artienden dudas.
 
 ## Parte C · Necesidades de los clientes
 
 **4. Una gestoría necesita instalar una red informática y configurar un servidor. ¿A cuál de las tres empresas contratarías? ¿Por qué?**
 
-Respuesta: …
+Respuesta: Redes Mancha ya que es la única que de dedica a eso.
 
 **5. Una tienda de ropa necesita una aplicación de gestión a medida. ¿A cuál de las tres empresas contratarías? ¿Por qué?**
 
-Respuesta: …
+Respuesta: Aplicaciones centro, ya que es la única que se dedica a programas a medida.
 
 ## Ampliación opcional · Organigrama
 
